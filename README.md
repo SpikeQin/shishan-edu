@@ -1,6 +1,6 @@
-# 蚀山教务管理系统 · StudentManager
+# 蚀山教务管理系统
 
-蚀山教务管理系统用于管理学生档案、选课和成绩。管理员按学期开班，学生在线选退课，任课教师给自己负责的教学班录分。教师还可以从蚀山在线判题系统（SSOJ）导入竞赛成绩。学生登录后可以查看各科成绩并下载中文 PDF 成绩单。
+蚀山教务管理系统用于管理学生档案、选课和成绩。管理员按学期开班，学生在线选退课，任课教师给自己负责的教学班录分。教师还可以从[蚀山在线判题系统（SSOJ）](https://github.com/SpikeQin/shishan-oj)导入竞赛成绩。学生登录后可以查看各科成绩并下载中文 PDF 成绩单。
 
 **技术栈**　Java 21 · Jakarta Servlet · JSP · JDBC · MySQL 8 · HikariCP · Apache POI
 
@@ -67,7 +67,7 @@
 
 ## 测试与部署
 
-[GitHub Actions 验收记录](https://github.com/SpikeQin/StudentManager/actions/runs/49068060679) 覆盖 35 项自动化测试、WAR 打包、15 个 JSP 的 Jasper 编译和 MySQL 8 选课测试。测试使用临时数据库和合成学生，执行结束后不保留学生数据。
+[GitHub Actions 验收记录](https://github.com/SpikeQin/shishan-edu/actions/runs/49097910326) 覆盖 41 项自动化测试、WAR 打包、15 个 JSP 的 Jasper 编译和 MySQL 8 选课测试。测试使用临时数据库和合成学生，执行结束后不保留学生数据。
 
 在仓库根目录执行 `mvn test`。当前测试集有 41 项，使用 H2 内存数据库和合成数据，无需配置 MySQL 或启动 Tomcat。覆盖建档回滚、分页筛选、操作日志页码边界、10,001 条成绩的统计与导出、个人成绩单权限，以及 OI 成绩匹配、批量写入和冲突回滚。[回归测试](src/test/java/servlet)
 

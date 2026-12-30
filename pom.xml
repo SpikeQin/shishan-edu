@@ -8,6 +8,8 @@
     <artifactId>student-manager</artifactId>
     <version>1.0-SNAPSHOT</version>
     <packaging>war</packaging>
+    <name>蚀山教务管理系统</name>
+    <url>https://github.com/SpikeQin/shishan-edu</url>
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
